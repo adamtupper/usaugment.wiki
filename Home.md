@@ -52,7 +52,7 @@ pip install '.[dev]'
 nbstripout --install
 ```
 
-## How to cite USAugment
+# How to cite USAugment
 
 If you use the augmentations in USAugment in your research, please cite our article [Revisiting Data Augmentation for Ultrasound Images](). This helps more people find and use the package and encourages us to continue maintaining and improving it!
 
