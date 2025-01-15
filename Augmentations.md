@@ -38,6 +38,8 @@ $$
 
 An example of a Gaussian shadow is shown below.
 
+[[https://github.com/adamtupper/usaugment/blob/main/figures/gaussian_shadow.png|alt=An example of the Gaussian shadow augmentation.]]
+
 # Haze Artifact
 
 Acoustic haze is a semi-static noise band that is sometimes present in ultrasound images. To mimic this, [Østvik et al. (2021)](https://ieeexplore.ieee.org/abstract/document/9335592) proposed a haze artifact augmentation that applies static with a Gaussian profile at a fixed distance (radius) from the probe. Guided by their illustrations, we implement this augmentation by generating a haze image $H$ that is added to the pixels that lie within the ultrasound scan mask $S$ in the original image $I$.
@@ -50,6 +52,10 @@ $$
 
 where $d = \sqrt{(x - 0.5)^2 + y^2}$ and $u \sim U(0, 1)$. This results in an image similar to the one shown below. By default, $r \sim U(0.05, 0.95)$ and $\sigma \sim U(0, 0.1)$.
 
+[[https://github.com/adamtupper/usaugment/blob/main/figures/haze_artifact.png|alt=An example of the haze artifact augmentation.]]
+
 # Speckle Reduction
 
 Speckle noise is caused by interference between ultrasound waves. The speckle pattern observed in images captured using machines from different vendors often differs due to image enhancement and various filtering methods. As described in [Østvik et al. (2021)](https://ieeexplore.ieee.org/abstract/document/9335592) we apply a bilateral filter with randomly sampled parameter values to reduce the effect of these speckle patterns. We use the bilateral filter implementation from scikit-image \citep{walt2014}. The $\sigma_\text{spatial}$ and $\sigma_\text{color}$ are sampled uniformly from the ranges $[0.1, 2.0)$ and $[0, 1)$, respectively. An example of this augmentation is shown below.
+
+[[https://github.com/adamtupper/usaugment/blob/main/figures/speckle_reduction.png|alt=An example of the speckle reduction augmentation.]]
