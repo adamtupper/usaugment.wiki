@@ -13,7 +13,7 @@ pip install usaugment
 
 # Get started using USAugment
 
-Here add a quick code demo showing how to compose a multiple augmentations together using Albumentations after the package is installed.
+The following example shows how to use the from USAugment with Albumentations. Note that the augmentations also require a binary scan mask identifying the region of the scan in the image (1 = pixels in the scan, 0 = otherwise).
 
 ```python
 >>> import albumentations as A
@@ -27,14 +27,16 @@ Here add a quick code demo showing how to compose a multiple augmentations toget
 ...     ],
 ...     additional_targets={"scan_mask": "mask"}
 ...)
->>> transformed = transform(image=image)
+>>> image = ... # Load image
+>>> scan_mask = ... # Load scan mask
+>>> transformed = transform(image=image, scan_mask=scan_mask)
 ```
 
-Checkout the [Augmentations](https://github.com/adamtupper/usaugment/wiki/augmentations) page for more detailed examples.
+Checkout the [Augmentations](https://github.com/adamtupper/usaugment/wiki/augmentations) for detailed descriptions of each augmentation.
 
 # Running the examples
 
-There's a notebook in the notebooks directory that provides examples that visualize the effects of each augmentation. You can run these examples using Binder (see the tag at the top of page) or locally by installing the optional `examples` dependencies (Matplotlib and Jupyter Notebook):
+There's a notebook in the [examples](https://github.com/adamtupper/usaugment/tree/main/examples) directory that provides examples that visualize the effects of each augmentation. You can run these examples on [Binder](https://mybinder.org/v2/gh/adamtupper/usaugment/HEAD?urlpath=%2Fdoc%2Ftree%2Fexamples%2Fostvik_augmentations.ipynb) or locally by installing the optional `examples` dependencies (Matplotlib and Jupyter Notebook):
 
 ```bash
 pip install '.[examples]'
@@ -55,7 +57,16 @@ pre-commit install
 
 # How to cite USAugment
 
-If you use the augmentations in USAugment in your research, please cite our article [Revisiting Data Augmentation for Ultrasound Images](). This helps more people find and use the package and encourages us to continue maintaining and improving it!
+If you use the augmentations in USAugment in your research, please cite our article [Revisiting Data Augmentation for Ultrasound Images](https://arxiv.org/abs/2501.13193). This helps more people find and use the package and encourages us to continue maintaining and improving it!
 
 ```
+@misc{tupper2025,
+      title={Revisiting Data Augmentation for Ultrasound Images}, 
+      author={Adam Tupper and Christian Gagné},
+      year={2025},
+      eprint={2501.13193},
+      archivePrefix={arXiv},
+      primaryClass={eess.IV},
+      url={https://arxiv.org/abs/2501.13193}, 
+}
 ```
