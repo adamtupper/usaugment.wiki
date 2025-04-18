@@ -13,7 +13,7 @@ pip install usaugment
 
 # Get started using USAugment
 
-The following example shows how to use the from USAugment with Albumentations. Note that the augmentations also require a binary scan mask identifying the region of the scan in the image (1 = pixels in the scan, 0 = otherwise).
+The following example shows how to use the augmentations with Albumentations. Note that the augmentations also require a binary scan mask identifying the region of the scan in the image (1 = pixels in the scan, 0 = otherwise).
 
 ```python
 >>> import albumentations as A
