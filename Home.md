@@ -1,10 +1,10 @@
-USAugment provides ultrasound-specific image transforms for training deep neural networks. It accompanies our article [Revisiting Data Augmentation for Ultrasound Images]().
+USAugment provides ultrasound-specific image transforms for training deep neural networks. It accompanies our article [Revisiting Data Augmentation for Ultrasound Images](https://openreview.net/forum?id=iGcxlTLIL5).
 
 [[https://github.com/adamtupper/usaugment/blob/main/figures/readme_banner.png|alt=Examples of each augmentation.]]
 
 # How to install USAugment
 
-This package can be installed from [PyPI]() by running:
+This package can be installed from [PyPI](https://pypi.org/project/usaugment/) by running:
 
 ```bash
 pip install usaugment
@@ -57,16 +57,17 @@ pre-commit install
 
 # How to cite USAugment
 
-If you use the augmentations in USAugment in your research, please cite our article [Revisiting Data Augmentation for Ultrasound Images](https://arxiv.org/abs/2501.13193). This helps more people find and use the package and encourages us to continue maintaining and improving it!
+If you use the augmentations in USAugment in your research, please cite our article [Revisiting Data Augmentation for Ultrasound Images](https://openreview.net/forum?id=iGcxlTLIL5). This helps more people find and use the package and encourages us to continue maintaining and improving it!
 
 ```
-@misc{tupper2025,
-      title={Revisiting Data Augmentation for Ultrasound Images}, 
-      author={Adam Tupper and Christian Gagné},
-      year={2025},
-      eprint={2501.13193},
-      archivePrefix={arXiv},
-      primaryClass={eess.IV},
-      url={https://arxiv.org/abs/2501.13193}, 
+@article{
+tupper2025,
+title={Revisiting Data Augmentation for Ultrasound Images},
+author={Adam Tupper and Christian Gagn{\'e}},
+journal={Transactions on Machine Learning Research},
+issn={2835-8856},
+year={2025},
+url={https://openreview.net/forum?id=iGcxlTLIL5},
+note={}
 }
 ```
